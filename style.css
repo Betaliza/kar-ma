@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top left, #ffcad4, #f4acb7, #9d4edd);
+    padding: 20px;
+    color: #2b133a;
+    overflow-x: hidden;
+}
+
+
+/* Kalp animasyonları */
+
+.hearts-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.heart {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: #ff4d6d;
+    transform: rotate(45deg);
+    animation: float 10s linear infinite;
+    opacity: 0.6;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: #ff4d6d;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -9px;
+    left: 0;
+}
+
+.heart::after {
+    left: -9px;
+    top: 0;
+}
+
+.heart:nth-child(1) {
+    left: 10%;
+    animation-duration: 12s;
+}
+
+.heart:nth-child(2) {
+    left: 35%;
+    animation-duration: 14s;
+}
+
+.heart:nth-child(3) {
+    left: 60%;
+    animation-duration: 11s;
+}
+
+.heart:nth-child(4) {
+    left: 85%;
+    animation-duration: 16s;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh) rotate(45deg);
+    }
+    to {
+        transform: translateY(-20vh) rotate(45deg);
+    }
+}
+
+
+/* Ana Kart */
+
+.card {
+    max-width: 700px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 24px;
+    padding: 26px 20px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Header */
+
+.header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.small-text {
+    font-size: 0.9rem;
+    color: #8f5b9b;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+#lover-name {
+    color: #e63972;
+    font-weight: 600;
+}
+
+.sub {
+    font-size: 0.95rem;
+    margin-top: 5px;
+    color: #7b4f82;
+}
+
+
+/* Chat görünümü */
+
+.chat-body {
+    background: #fff4fa;
+    border-radius: 18px;
+    padding: 15px;
+    max-height: 330px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.dot1 {
+    background: #ff5f5f;
+}
+
+.dot2 {
+    background: #ffbd4a;
+}
+
+.dot3 {
+    background: #28c840;
+}
+
+
+/* Mesaj balonları */
+
+.msg {
+    max-width: 80%;
+    padding: 10px 12px;
+    border-radius: 16px;
+    margin-bottom: 10px;
+    animation: fadeIn 0.4s ease forwards;
+    opacity: 0;
+}
+
+.msg-left {
+    background: #ffe3ee;
+    margin-right: auto;
+}
+
+.msg-right {
+    background: #d9f2ff;
+    margin-left: auto;
+}
+
+.author {
+    font-size: 0.75rem;
+    color: #8f5b9b;
+    margin-bottom: 3px;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        transform: translateY(8px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* Buton */
+
+#start-btn {
+    width: 100%;
+    padding: 11px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, #ff758f, #ff4d6d);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#start-btn:hover {
+    transform: scale(1.02);
+}
+
+
+/* Hikaye bölümü */
+
+.memory-section {
+    margin-top: 18px;
+    border-top: 1px dashed #f0aec4;
+    padding-top: 10px;
+}
+
+.memory-text {
+    margin-top: 5px;
+    font-size: 0.95rem;
+}
+
+
+/* Footer */
+
+.footer {
+    margin-top: 15px;
+    border-top: 1px solid #f2d0e0;
+    padding-top: 10px;
+    font-size: 0.9rem;
+    color: #7b4f82;
+}
+
+.signature {
+    display: block;
+    color: #c9184a;
+    font-weight: 600;
+}

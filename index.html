@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Sevgilime Mesajlar 💌</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="hearts-bg">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <main class="card">
+        <header class="header">
+            <p class="small-text">Sana özel mesaj kutum var 💌</p>
+            <h1>
+                Sevgilim
+                <span id="lover-name">Sumeyyyyeeeeem</span> 💖
+            </h1>
+            <p class="sub">Bu sayfadaki her mesaj sadece senin için yazıldı. ✨</p>
+        </header>
+
+        <section class="chat-section">
+            <div class="chat-header">
+                <span class="dot dot1"></span>
+                <span class="dot dot2"></span>
+                <span class="dot dot3"></span>
+                <span class="chat-title">Bizim sohbetimiz 💬</span>
+            </div>
+
+            <div class="chat-body" id="chat-body">
+                <!-- Mesaj balonları -->
+                <div class="msg msg-left bubble hidden">
+                    <span class="author">Ben 🧑‍💻</span>
+                    <p>Seni çok seviyorum güzelimmmmmm 💕</p>
+                </div>
+
+                <div class="msg msg-right bubble hidden">
+                    <span class="author"><span id="lover-short">Sen 💖</span></span>
+                    <p>güzelim diyen ağzını yerimmmm</p>
+                </div>
+
+                <div class="msg msg-left bubble hidden">
+                    <span class="author">Ben 🧑‍💻</span>
+                    <p>
+                        taxi duragına gel seriii
+                    </p>
+                </div>
+
+                <div class="msg msg-right bubble hidden">
+                    <span class="author"><span id="lover-short-2">Sen 💖</span></span>
+                    <p>
+                        geliom
+                    </p>
+                </div>
+
+                <div class="msg msg-left bubble hidden">
+                    <span class="author">Ben 🧑‍💻</span>
+                    <p>
+                        dicek bisi bulamadım amq
+                    </p>
+                </div>
+
+                <div class="msg msg-left bubble hidden">
+                    <span class="author">Ben 🧑‍💻</span>
+                    <p>
+                        Kısacası... Seni <strong>çok</strong> seviyorum. Hem de kelimelerin yetmediği kadar; herkesten ve her şeyden daha çok. ❤️
+                    </p>
+                </div>
+            </div>
+
+            <button id="start-btn">Mesajları görmeye başla 💌</button>
+        </section>
+
+        <section class="memory-section">
+            <h2>Bizim hikayemizden minicik bir satır 💫</h2>
+            <p><strong>Tanıştığımız gün:</strong> <span id="first-day">12.12.2025</span></p>
+            <p class="memory-text">
+                Bir insanın beni sevebileceğini, benim de bir insanı bu kadar çok sevebileceğimi aklımdan bile geçirmezdim... Ama sen gerçekten ayrı bir şeysin kadın. İyi ki hayatıma girdin, iyi ki varsın. ❤️
+            </p>
+        </section>
+
+        <footer class="footer">
+            <p>
+                Bu sayfayı, sırf yüzünde minicik bir gülümseme olsun diye kodladım. 😊
+                <span class="signature">❤️ Sevgilin: hillo</span>
+            </p>
+            <p class="date">
+                Bu siteyi senin için yaptığım gün: <span id="today-date"></span>
+            </p>
+        </footer>
+    </main>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
